@@ -1,0 +1,11 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: desafio-clientes
+    ports:
+      - "8080:80"
+    volumes:
+      - ./:/var/www/html:ro
+    restart: unless-stopped
